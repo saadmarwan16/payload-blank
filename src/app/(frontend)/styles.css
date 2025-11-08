@@ -92,73 +92,45 @@ svg {
 .home {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: start;
   align-items: center;
   height: 100vh;
+  gap: 36px;
   padding: 45px;
   max-width: 1024px;
   margin: 0 auto;
   overflow: hidden;
 
-  @media (max-width: 400px) {
-    padding: 24px;
-  }
-
-  .content {
+  .todos-container {
+    width: 100%;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    flex-grow: 1;
-
-    h1 {
-      text-align: center;
-    }
-  }
-
-  .links {
-    display: flex;
-    align-items: center;
     gap: 12px;
-
-    a {
-      text-decoration: none;
-      padding: 0.25rem 0.5rem;
-      border-radius: 4px;
-    }
-
-    .admin {
-      color: rgb(0, 0, 0);
-      background: rgb(1000, 1000, 1000);
-      border: 1px solid rgb(0, 0, 0);
-    }
-
-    .docs {
-      color: rgb(1000, 1000, 1000);
-      background: rgb(0, 0, 0);
-      border: 1px solid rgb(1000, 1000, 1000);
-    }
   }
 
-  .footer {
-    display: flex;
-    align-items: center;
-    gap: 8px;
+  .todo-item {
+    border-radius: 8px;
+    background-color: blue;
+    width: 100%;
+    padding: 8px 12px;
 
-    @media (max-width: 1024px) {
-      flex-direction: column;
-      gap: 6px;
+    input {
+      margin: 0;
     }
 
     p {
       margin: 0;
     }
+  }
 
-    .codeLink {
-      text-decoration: none;
-      padding: 0 0.5rem;
-      background: rgb(60, 60, 60);
-      border-radius: 4px;
-    }
+  .todo-item-title {
+    display: flex;
+    justify-content: start;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .todo-item-date {
+    font-size: 12px;
   }
 }
